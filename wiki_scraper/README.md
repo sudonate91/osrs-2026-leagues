@@ -14,7 +14,7 @@ Or double-click: `update_wiki.bat`
 
 ## Output
 
-Saved to `../output/`:
+Saved to `output/` (in this folder):
 
 - **`osrs_league_latest_YYYYMMDD.zip`** - Latest with date (easy upload!)
 - **`latest/pages.json`** - All pages in one JSON file (BEST for ChatGPT)

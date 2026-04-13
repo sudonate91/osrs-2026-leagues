@@ -28,7 +28,7 @@ def main():
     
     # Create output directories
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    output_base = Path("../output")
+    output_base = Path("output")
     
     # Save timestamped version
     timestamped_dir = output_base / timestamp
